@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-cloud",
+      "description": "Avatar for the Cloud Universe user",
+      "imageUrl": "https://images.unsplash.com/photo-1653739272892-f7ba77dc5043?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjbG91ZCUyMGlsbHVzdHJhdGlvbnxlbnwwfHx8fDE3NjU4ODI4MTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cloud illustration"
+    },
+    {
+      "id": "user-avatar-bloom",
+      "description": "Avatar for the Bloom Universe user",
+      "imageUrl": "https://images.unsplash.com/photo-1584283667103-94e61b1531c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmbG93ZXIlMjBpbGx1c3RyYXRpb258ZW58MHx8fHwxNzY1ODgyODE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower illustration"
+    }
+  ]
 }
